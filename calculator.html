@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Use the Interactive Calculator for quick arithmetic calculations." name="description"/>
+  <title>
+   Interactive Calculator | Calculator
+  </title>
+  <link href="https://github.com/Nandhu546/Interactive-Calculator.git/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    <span class="brand-icon">
+     I
+    </span>
+    <span>
+     Interactive
+     <span class="brand-accent">
+      Calc
+     </span>
+    </span>
+   </a>
+   <button aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle">
+    ☰
+   </button>
+   <nav class="main-nav">
+    <a href="index.html">
+     Home
+    </a>
+    <a class="active" href="calculator.html">
+     Calculator
+    </a>
+    <a href="guide.html">
+     Guide
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="contact.html">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main class="page-main">
+   <div class="section-heading">
+    <span class="eyebrow">
+     THE CALCULATOR
+    </span>
+    <h1>
+     Make every calculation
+     <span class="gradient-text">
+      count.
+     </span>
+    </h1>
+    <p>
+     Use the buttons or your keyboard to calculate.
+    </p>
+   </div>
+   <section class="calculator-layout">
+    <div class="calculator-card">
+     <div class="calc-header">
+      <span>
+       <span class="status-dot">
+       </span>
+       READY TO CALCULATE
+      </span>
+      <span class="calc-brand">
+       I-CALC
+      </span>
+     </div>
+     <div aria-live="polite" class="display">
+      <div class="display-history" id="history">
+      </div>
+      <div class="display-value" id="display">
+       0
+      </div>
+     </div>
+     <div class="keypad">
+      <button class="key key-action" data-action="clear">
+       AC
+      </button>
+      <button aria-label="Backspace" class="key key-action" data-action="delete">
+       ⌫
+      </button>
+      <button class="key key-operator" data-value="%">
+       %
+      </button>
+      <button class="key key-operator" data-value="/">
+       &divide;
+      </button>
+      <button class="key" data-value="7">
+       7
+      </button>
+      <button class="key" data-value="8">
+       8
+      </button>
+      <button class="key" data-value="9">
+       9
+      </button>
+      <button class="key key-operator" data-value="*">
+       &times;
+      </button>
+      <button class="key" data-value="4">
+       4
+      </button>
+      <button class="key" data-value="5">
+       5
+      </button>
+      <button class="key" data-value="6">
+       6
+      </button>
+      <button class="key key-operator" data-value="-">
+       &minus;
+      </button>
+      <button class="key" data-value="1">
+       1
+      </button>
+      <button class="key" data-value="2">
+       2
+      </button>
+      <button class="key" data-value="3">
+       3
+      </button>
+      <button class="key key-operator" data-value="+">
+       +
+      </button>
+      <button class="key key-action" data-action="sign">
+       +/&minus;
+      </button>
+      <button class="key" data-value="0">
+       0
+      </button>
+      <button class="key" data-value=".">
+       .
+      </button>
+      <button class="key key-equals" data-action="equals">
+       =
+      </button>
+     </div>
+     <p class="keyboard-hint">
+      Keyboard: 0&ndash;9 &middot; + &minus; * / &middot; Enter = &middot; Backspace &middot; Esc clear
+     </p>
+    </div>
+    <aside class="calc-info">
+     <span class="eyebrow">
+      QUICK GUIDE
+     </span>
+     <h2>
+      Simple controls.
+      <br/>
+      Clear results.
+     </h2>
+     <div class="info-item">
+      <b>
+       AC
+      </b>
+      <div>
+       <strong>
+        All clear
+       </strong>
+       <p>
+        Reset the current calculation.
+       </p>
+      </div>
+     </div>
+     <div class="info-item">
+      <b>
+       ⌫
+      </b>
+      <div>
+       <strong>
+        Delete
+       </strong>
+       <p>
+        Remove the last entered character.
+       </p>
+      </div>
+     </div>
+     <div class="info-item">
+      <b>
+       %
+      </b>
+      <div>
+       <strong>
+        Percentage
+       </strong>
+       <p>
+        Convert the current number to a percentage.
+       </p>
+      </div>
+     </div>
+     <div class="info-item">
+      <b>
+       =
+      </b>
+      <div>
+       <strong>
+        Calculate
+       </strong>
+       <p>
+        Evaluate the expression and show the result.
+       </p>
+      </div>
+     </div>
+    </aside>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <a class="brand" href="index.html">
+    <span class="brand-icon">
+     I
+    </span>
+    <span>
+     Interactive
+     <span class="brand-accent">
+      Calc
+     </span>
+    </span>
+   </a>
+   <p>
+    Built with HTML, CSS and JavaScript.
+   </p>
+   <span>
+    &copy; 2026 Interactive Calculator Project
+   </span>
+  </footer>
+  <script src="js/main.js">
+  </script>
+  <script src="js/calculator.js">
+  </script>
+ </body>
+</html>

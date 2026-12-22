@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Interactive Calculator.">
+    <title>Interactive Calculator | Contact</title>
+    <link href="https://github.com/Nandhu546/Interactive-Calculator.git/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-icon">I</span>
+            <span>Interactive<span class="brand-accent">Calc</span></span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="guide.html">Guide</a>
+            <a href="about.html">About</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-main narrow">
+        <div class="section-heading">
+            <span class="eyebrow">GET IN TOUCH</span>
+            <h1>Have a question? <span class="gradient-text">Say hello.</span></h1>
+            <p>Send a message and see it appear in the conversation below.</p>
+        </div>
+
+        <form class="content-card contact-form" id="contactForm">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your name" required>
+
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required>
+
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+
+            <button class="btn btn-primary" type="submit">Send message →</button>
+            <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        </form>
+
+        <section class="content-card conversation-card">
+            <div class="conversation-heading">
+                <div>
+                    <span class="eyebrow">MESSAGE INBOX</span>
+                    <h2>Conversation</h2>
+                </div>
+                <span class="online-status"><span class="status-dot"></span> Demo inbox</span>
+            </div>
+
+            <div class="chat-thread" id="chatThread" aria-live="polite">
+                <div class="chat-row received-row">
+                    <div class="chat-avatar">I</div>
+                    <div class="chat-message-wrap">
+                        <span class="chat-sender">Interactive Calc</span>
+                        <div class="chat-bubble received-bubble">Hello! Thank you for visiting. Send us a message and it will appear here.</div>
+                        <span class="chat-time">Welcome message</span>
+                    </div>
+                </div>
+            </div>
+            <p class="chat-note">Your message appears on the right. The demo reply appears on the left.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand" href="index.html"><span class="brand-icon">I</span><span>Interactive<span class="brand-accent">Calc</span></span></a>
+        <p>Built with HTML, CSS and JavaScript.</p>
+        <span>© 2026 Interactive Calculator Project</span>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
